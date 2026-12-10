@@ -43,7 +43,7 @@ Markdown 拡張構文や CSS ユーティリティクラスを使って、あな
 
 | ツール                            | バージョン   |
 |--------------------------------|---------|
-| [Node.js](https://nodejs.org/) | 20.18.0 |
+| [Node.js](https://nodejs.org/) | 24      |
 | [pnpm](https://pnpm.io/)       | 9.15.1  |
 
 > [!tip]
