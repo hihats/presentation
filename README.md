@@ -43,14 +43,14 @@ Feel free to customize them to suit your preferences!
 
 | Tools                          | version |
 |--------------------------------|---------|
-| [Node.js](https://nodejs.org/) | 22      |
+| [Node.js](https://nodejs.org/) | 24      |
 | [pnpm](https://pnpm.io/)       | 9.15.1  |
 
 > [!tip]
 > It is recommended to install Node.js using a version manager such as [nodenv](https://github.com/nodenv/nodenv).
 
 > [!warning]
-> Node.js 25.7+ (including v26.x as of this writing) has a known upstream regression that breaks `yargs`, a dependency of Marp CLI, causing `pnpm dev`/`pnpm build` to crash with `ReferenceError: require is not defined in ES module scope` ([nodejs/node#61971](https://github.com/nodejs/node/issues/61971)). Make sure your active Node.js version matches the one above.
+> Use the Node.js version in `.node-version`. `pnpm dev`/`pnpm build` is confirmed to crash on Node.js 26.15.0 with `ReferenceError: require is not defined in ES module scope`, caused by a regression affecting `yargs`, a dependency of Marp CLI ([nodejs/node#61971](https://github.com/nodejs/node/issues/61971)).
 
 ## 🎉 Getting Started
 

@@ -66,7 +66,7 @@ The engine.mjs file extends Marp with these markdown-it plugins:
 
 ## Development Notes
 - Uses pnpm as package manager
-- Requires Node.js 22+
+- Node.js version follows `.node-version` (24.24.0). Node 26.15.0 is confirmed to fail `pnpm build` with a `yargs` `ReferenceError` (nodejs/node#61971)
 - VSCode Marp extension features are limited due to custom engine
 - Language setting: Japanese (configured in .marprc.yml)
 - Theme: Custom based on Marp's gaia theme
