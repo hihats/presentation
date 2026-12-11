@@ -35,7 +35,7 @@ jobs:
       - name: Generate index page
         run: node scripts/generate-index.mjs dist
       - name: Upload artifacts
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: "dist/"
   deploy:
