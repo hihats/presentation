@@ -13,7 +13,7 @@ headingDivider: 2
 
 <!-- _class: nolead -->
 # エンジニアリングポリシーを作ったらドラえもんになった話
-![bg fit](https://slides.hihats.pro/images/policy_to_doraemon.png)
+![bg fit](./images/policy_to_doraemon.png)
 
 ## Index
 1. 自己紹介
