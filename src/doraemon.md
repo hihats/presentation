@@ -69,7 +69,7 @@ job_description: クラウドソーシングマッチングプラットフォー
 ## エンジニアの仕事を子どもにもわかるように説明しようとすると
 - ソフトウェアという縛りは一旦外した方がよい
 - 歴史的にみて、工学の発展は人類の発展そのもの
-![w:900](images/engineering_development.png)
+![w:660](images/engineering_development.png)
 
 ## 前にこんなことも呟いていた
 ![2024年1月のツイート「エンジニアの役割はその時代の要請に基づいて人々の夢を実現すること」](images/tweet202401.png)
