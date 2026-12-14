@@ -68,7 +68,7 @@ _class: nolead
 
 ## でしょうね
 
-![bg fit](../images/deshoune.png)
+![bg fit](../images/deshoune.webp)
 <!-- _class: nolead -->
 
 ## 「開発組織の成果をどう見せるか」は、分割統治できない

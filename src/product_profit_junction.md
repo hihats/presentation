@@ -46,7 +46,7 @@ job_description: ソフトウェアエンジニアのIC
 * それに対して思うこと
 
 ## でしょうね
-![bg fit](images/deshoune.png)
+![bg fit](images/deshoune.webp)
 <!-- _class: nolead -->
 
 

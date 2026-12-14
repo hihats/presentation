@@ -263,7 +263,7 @@ IT部門自体を系列のシステム子会社に切り離したり、汎用パ
 -->
 
 ## UNIVAC
-![bg left:70%](images/univac.png)
+![bg left:70%](images/univac.webp)
 1952年の大統領選挙の夜、選挙結果の予測に使われた様子
 
 ---
