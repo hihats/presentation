@@ -111,7 +111,7 @@ headingDivider: 2
 ![bg right:45%](images/cwbackground.png)
 ---
 価値は上位が優先される
-![bg fit](images/valuepiramid.png)
+![bg fit](images/valuepiramid.webp)
 
 ## Outcome
 プロダクトにおける成果が何かをプロダクト全員で共通認識をもち、成果を突き詰めること

@@ -13,7 +13,7 @@ headingDivider: 2
 
 <!-- _class: nolead -->
 # エンジニアリングポリシーを作ったらドラえもんになった話
-![bg fit](./images/policy_to_doraemon.png)
+![bg fit](./images/policy_to_doraemon.webp)
 
 ## Index
 1. 自己紹介
@@ -64,12 +64,12 @@ job_description: クラウドソーシングマッチングプラットフォー
 
 ## 余談
 我が家には3人子どもがおりまして、彼らが「エンジニアになりたいと言い出したら自分はどうするか？」を考えてみた
-![w:700 center](images/family.png)
+![w:700 center](images/family.webp)
 
 ## エンジニアの仕事を子どもにもわかるように説明しようとすると
 - ソフトウェアという縛りは一旦外した方がよい
 - 歴史的にみて、工学の発展は人類の発展そのもの
-![w:900](images/engineering_development.png)
+![w:900](images/engineering_development.webp)
 
 ## 前にこんなことも呟いていた
 ![2024年1月のツイート「エンジニアの役割はその時代の要請に基づいて人々の夢を実現すること」](images/tweet202401.png)
